@@ -1,0 +1,8 @@
+{
+  "appId": "com.numerologystudio.app",
+  "appName": "Numerology Studio",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
